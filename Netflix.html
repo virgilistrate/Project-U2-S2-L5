@@ -19,7 +19,10 @@
     />
   </head>
   <body style="background-color: black">
-    <nav class="navbar navbar-dark bg-dark">
+    <nav
+      style="background-color: black"
+      class="navbar navbar-dark navbar-expand-lg fs-lg-3"
+    >
       <div
         class="container-fluid d-flex aling-items-center justify-content-start"
       >
@@ -30,39 +33,52 @@
             style="width: 10vw"
           />
         </a>
-        <div>
-          <ul class="navbar-nav d-flex flex-row collapse-sm">
-            <li class="nav-item">
-              <a href="#" class="nav-link p-2">Home</a>
+        <button
+          class="navbar-toggler mx-3"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item fs-3 mx-2">
+              <a class="nav-link active fw-semibold" href="#">TV Shows</a>
             </li>
-            <li class="nav-item">
-              <a href="#" class="nav-link active p-2">TV Shows</a>
+
+            <li class="nav-item fs-3 mx-2">
+              <a class="nav-link" href="#">Home</a>
             </li>
-            <li class="nav-item">
-              <a href="#" class="nav-link p-2">Movies</a>
+            <li class="nav-item fs-3 mx-2">
+              <a class="nav-link" href="#">Movies</a>
             </li>
-            <li class="nav-item">
-              <a href="#" class="nav-link p-2">Recently Added</a>
+            <li class="nav-item fs-3 mx-2">
+              <a class="nav-link" href="#">Recently Added</a>
             </li>
-            <li class="nav-item">
-              <a href="#" class="nav-link p-2">My List</a>
+            <li class="nav-item fs-3 mx-2">
+              <a class="nav-link" href="#">My List</a>
             </li>
           </ul>
         </div>
         <div class="ms-auto d-flex flex-row">
           <ul class="navbar-nav d-flex flex-row">
-            <li class="nav-item">
+            <li class="nav-item fs-3 mx-2">
               <a href="#" class="nav-link p-2">
                 <i class="fas fa-search"></i
               ></a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item fs-3 mx-2">
               <a href="#" class="nav-link active p-2">KIDS</a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item fs-3 mx-2">
               <a href="#" class="nav-link p-2"><i class="fas fa-bell"></i></a>
             </li>
-            <li class="nav-item">
+            <li class="nav-item fs-3 mx-2">
               <a
                 class="nav-link dropdown-toggle d-flex align-items-center"
                 href="#"
@@ -73,7 +89,7 @@
               >
                 <img
                   src="assets/avatar.png"
-                  style="width: 2.2vw"
+                  style="width: 1.5vw"
                   class="rounded"
                   alt="Profile"
                 />
@@ -86,12 +102,12 @@
     <div
       class="container d-flex flex-row m-0 pt-4 px-3 text-aling-center aling-items-center justify-content-start"
     >
-      <h2 style="color: white; margin-right: 4vw" class="mx-4 mt-3">
+      <h1 style="color: white; margin-right: 4vw" class="mx-4 mt-3 fs-1">
         TV Shows
-      </h2>
-      <div class="dropdown open mt-3">
+      </h1>
+      <div class="dropdown open mt-3 fs-2">
         <button
-          class="btn btn-secondary dropdown-toggle"
+          class="btn btn-secondary dropdown-toggle fs-3"
           style="background-color: black"
           type="button"
           id="triggerId"
@@ -110,107 +126,112 @@
 
     <h3 style="padding-top: 3vw; color: white" class="ps-5">Trending now</h3>
 
-    <div class="d-flex overflow-auto g-2 m-4">
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+    <div class="d-flex overflow-auto scroll-container g-2 m-4">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media1.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media10.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media11.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media12.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media13.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media15.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media20.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media21.webp" style="width: 100%" alt="" />
       </div>
     </div>
     <h3 style="padding-top: 3vw; color: white" class="ps-5">Whatch it again</h3>
 
-    <div class="d-flex overflow-auto g-2 m-4">
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+    <div class="d-flex overflow-auto scroll-container g-2 m-4">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media16.webp" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media2.webp" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media3.webp" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media4.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media5.webp" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media6.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media22.webp" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media23.webp" style="width: 100%" alt="" />
       </div>
     </div>
     <h3 style="padding-top: 3vw; color: white" class="ps-5">New Releases</h3>
 
-    <div class="d-flex overflow-auto g-2 m-4">
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+    <div class="d-flex overflow-auto scroll-container g-2 m-4 mb-5">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media7.webp" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media8.webp" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media9.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media16.webp" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media17.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media24.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media18.jpg" style="width: 100%" alt="" />
       </div>
-      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-1">
+      <div class="flex-shrink-0 col-6 col-md-3 col-lg-2 px-2">
         <img src="media/media25.webp" style="width: 100%" alt="" />
       </div>
     </div>
 
+    <style>
+      .scroll-container {
+        overflow-x: auto;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+      }
+    </style>
+
     <footer
-      class="bg-dark text-secondary pt-5 pb-3 justify-content-center text-aling-center"
+      class="bg-dark text-secondary pt-5 pb-3 justify-content-center text-aling-center fs-2"
     >
-      <div
-        style="padding-left: 7vw; padding-right: 7vw"
-        class="container justify-content-center text-aling-center"
-      >
+      <div class="container justify-content-center text-aling-center">
         <div class="mb-4">
-          <a href="#" class="text-secondary me-3 fs-4"
+          <a href="#" class="text-secondary me-3 fs-lg-4"
             ><i class="fab fa-facebook-square"></i
           ></a>
-          <a href="#" class="text-secondary me-3 fs-4"
+          <a href="#" class="text-secondary me-3 fs-lg-4"
             ><i class="fab fa-instagram"></i
           ></a>
-          <a href="#" class="text-secondary me-3 fs-4"
+          <a href="#" class="text-secondary me-3 fs-lg-4"
             ><i class="fab fa-twitter"></i
           ></a>
-          <a href="#" class="text-secondary me-3 fs-4"
+          <a href="#" class="text-secondary me-3 fs-lg-4"
             ><i class="fab fa-youtube"></i
           ></a>
         </div>
